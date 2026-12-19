@@ -1,0 +1,1162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="BhashaBridge - Learn Without Language Barriers. An AI-powered multilingual learning ecosystem.">
+
+    <title>BhashaBridge | Learn Without Language Barriers</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- JavaScript Connection -->
+    <script
+        src="{{ url_for('static', filename='js/script.js') }}"
+        defer>
+    </script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">
+    Skip to main content
+    </a>
+    <!-- HEADER -->
+    <header class="header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">🌉</span>
+                <span>BhashaBridge</span>
+            </a>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+
+                <a href="#home" data-i18n="navHome">Home</a>
+
+                <a href="#ai-assistant" data-i18n="navAssistant">
+    AI Assistant
+</a>
+
+<a href="#lecture-to-notes" data-i18n="navTools">
+    Study Tools
+</a>
+<a href="#photo-learning" data-i18n="navPhoto">
+    Photo Learning
+</a>
+
+<a href="#pdf-upload" data-i18n="navPdf">
+    PDF Learning
+</a>
+
+<a href="#study-planner" data-i18n="navPlanner">
+    Study Planner
+</a>
+                <a href="#progress-tracker" data-i18n="navProgress">
+                    My Progress
+                </a>
+
+                <select id="languageSelector"
+                    aria-label="Select language">
+                    <option value="en">English</option>
+                    <option value="gu">ગુજરાતી</option>
+                    <option value="hi">हिन्दी</option>
+                </select>
+
+                <a href="#ai-assistant"
+    class="nav-button"
+    data-i18n="navGetStarted">
+    Get Started
+</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main id="main-content" aria-label="Main page content">
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home" aria-labelledby="heroMainHeading">
+
+            <div class="hero-content">
+
+                <span class="hero-label"
+                    data-i18n="heroLabel">
+                    AI-Powered Multilingual Learning
+                </span>
+
+                <h1 id="heroMainHeading" data-i18n="heroTitle">
+                    Learn Without Language Barriers.
+                </h1>
+
+                <p data-i18n="heroDescription">
+                    Your language should never limit your knowledge.
+                    Learn, understand and practice with AI-powered
+                    multilingual education.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#features"
+                        class="primary-button"
+                        data-i18n="getStarted">
+                        Get Started
+                    </a>
+
+                    <a href="#how-it-works"
+                        class="secondary-button"
+                        data-i18n="exploreFeatures">
+                        Explore Features
+                    </a>
+
+                </div>
+
+                <div class="language-tags">
+                    <span>🇮🇳 ગુજરાતી</span>
+                    <span>🇮🇳 हिन्दी</span>
+                    <span>🌍 English</span>
+                </div>
+
+            </div>
+
+
+            <!-- HERO VISUAL -->
+            <div class="hero-visual">
+
+                <div class="visual-card">
+
+                    <div class="visual-icon">📚</div>
+
+                    <h3 data-i18n="visualTitle">Learn Smarter</h3>
+
+                       <p data-i18n="visualDescription">
+                          Knowledge in your language.
+                       </p>
+
+                    <div class="visual-language">
+                        <span>ગુજરાતી</span>
+                        <span>हिन्दी</span>
+                        <span>English</span>
+                    </div>
+
+                    <div class="visual-decoration">
+                        🧠 ✨ 🌍
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES SECTION -->
+        <section class="features section" id="features" aria-labelledby="featuresMainHeading">
+
+            <div class="section-heading">
+
+                <span class="section-label"
+                    data-i18n="featuresLabel">
+                    WHAT WE OFFER
+                </span>
+
+                <h2 id="featuresMainHeading" data-i18n="featuresTitle">
+                    Everything You Need to Learn Better
+                </h2>
+
+                <p data-i18n="featuresDescription">
+                    Powerful learning tools designed to make
+                    education easier and more accessible.
+                </p>
+
+            </div>
+
+
+            <div class="features-grid">
+
+                <!-- Feature 1 -->
+                <article class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3 data-i18n="feature1Title">
+                        AI Learning Assistant
+                    </h3>
+                    <p data-i18n="feature1Desc">
+                        Ask questions and understand difficult
+                        concepts in your preferred language.
+                    </p>
+                    <a href="#ai-assistant" class="feature-button">
+    Explore Feature
+</a>
+                </article>
+
+
+                <!-- Feature 2 -->
+                <article class="feature-card">
+                    <div class="feature-icon">🎙️</div>
+                    <h3 data-i18n="feature2Title">
+                        Lecture to Notes
+                    </h3>
+                    <p data-i18n="feature2Desc">
+                        Transform classroom lectures into
+                        structured learning notes.
+                    </p>
+                    <a href="#lecture-to-notes" class="feature-button">
+    Explore Feature
+</a>
+                </article>
+
+
+                <!-- Feature 3 -->
+                <article class="feature-card">
+                    <div class="feature-icon">📄</div>
+                    <h3 data-i18n="feature3Title">
+                        Photo/PDF to Learning
+                    </h3>
+                    <p data-i18n="feature3Desc">
+                        Turn educational documents and photos
+                        into easy-to-understand content.
+                    </p>
+                    <a href="#photo-learning" class="feature-button">
+    Explore Feature
+</a>
+                </article>
+
+
+                <!-- Feature 4 -->
+                <article class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3 data-i18n="feature4Title">
+                        AI Notes and Explanations
+                    </h3>
+                    <p data-i18n="feature4Desc">
+                        Get simplified explanations and
+                        organized study notes.
+                    </p>
+                   <a href="#pdf-upload" class="feature-button">
+    Explore Feature
+</a>
+                </article>
+
+
+                <!-- Feature 5 -->
+                <article class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3 data-i18n="feature5Title">
+                        AI Quiz Generator
+                    </h3>
+                    <p data-i18n="feature5Desc">
+                        Practice your knowledge with
+                        automatically generated quizzes.
+                    </p>
+                   <a href="#pdf-upload" class="feature-button">
+    Explore Feature
+</a>
+                </article>
+
+
+                <!-- Feature 6 -->
+                <article class="feature-card">
+                    <div class="feature-icon">📅</div>
+                    <h3 data-i18n="feature6Title">
+                        Smart Study Planner
+                    </h3>
+                    <p data-i18n="feature6Desc">
+                        Organize your study sessions
+                        and manage your learning goals.
+                    </p>
+                    <a href="#study-planner" class="feature-button">
+    Explore Feature
+</a>
+                </article>
+
+
+                <!-- Feature 7 -->
+                <article class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 data-i18n="feature7Title">
+                        Student Progress Tracker
+                    </h3>
+                    <p data-i18n="feature7Desc">
+                        Track learning progress and
+                        identify areas for improvement.
+                    </p>
+                    <a href="#progress-tracker" class="feature-button">
+    Explore Feature
+</a>
+                </article>
+
+
+                <!-- Feature 8 -->
+                <article class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3 data-i18n="feature8Title">
+                        Multilingual and Voice Features
+                    </h3>
+                    <p data-i18n="feature8Desc">
+                        Experience accessible learning
+                        across multiple languages.
+                    </p>
+                    <a href="#pdf-upload" class="feature-button">
+    Explore Feature
+</a>
+                </article>
+
+            </div>
+
+        </section>
+        
+        <!-- STANDALONE AI LEARNING ASSISTANT -->
+         <section class="ai-assistant-section section" id="ai-assistant" aria-labelledby="assistantMainHeading">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    YOUR PERSONAL AI TUTOR
+                </span>
+
+                <h2 id="assistantMainHeading">Ask Your AI Learning Assistant</h2>
+
+                <p>
+                    Ask any study-related question and understand
+                    difficult concepts in your preferred language.
+                </p>
+
+            </div>
+
+            <div class="ai-assistant-container">
+
+                <label for="assistantLanguage">
+                    Choose Your Language:
+                </label>
+
+                <select id="assistantLanguage">
+
+                    <option value="English">English</option>
+
+                    <option value="Gujarati">
+                        ગુજરાતી (Gujarati)
+                    </option>
+
+                    <option value="Hindi">
+                        हिन्दी (Hindi)
+                    </option>
+
+                </select>
+
+                <label for="assistantQuestion">
+                    Enter Your Question:
+                </label>
+
+                <textarea
+                    id="assistantQuestion"
+                    rows="5"
+                    maxlength="4000"
+                    placeholder="Example: Explain Artificial Intelligence in simple words.">
+                </textarea>
+
+                <button
+                    type="button"
+                    id="askAssistantButton"
+                    class="primary-button">
+
+                    Ask AI Assistant
+
+                </button>
+
+                <div
+    id="assistantAnswer"
+    class="assistant-answer"
+    aria-live="polite"
+    aria-atomic="true"
+    role="status">
+
+</div>
+
+            </div>
+
+        </section>
+        <!-- END AI LEARNING ASSISTANT -->
+        
+<!-- LECTURE TO NOTES SECTION -->
+<section class="lecture-notes-section section" id="lecture-to-notes" aria-labelledby="lectureMainHeading">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            AI-POWERED LECTURE LEARNING
+        </span>
+
+       <h2 id="lectureMainHeading">Turn Your Lecture into Study Notes</h2>
+
+        <p>
+            Upload your classroom recording, convert speech into text,
+            and create organized notes in your preferred language.
+        </p>
+
+    </div>
+
+    <div class="lecture-notes-container">
+
+        <div class="upload-icon">🎙️</div>
+
+        <h3>Upload Your Lecture Recording</h3>
+
+        <p>
+            Select an audio recording from your device.
+            Supported formats: MP3, WAV, M4A, OGG, FLAC, AAC and WEBM.
+        </p>
+
+        <label for="lectureAudioFile" class="primary-button">
+            Choose Lecture Audio
+        </label>
+
+        <input
+            type="file"
+            id="lectureAudioFile"
+            accept=".mp3,.wav,.m4a,.ogg,.flac,.aac,.webm,audio/*"
+            hidden
+        >
+
+        <p id="lectureAudioFileName" class="file-name">
+            No lecture recording selected
+        </p>
+
+        <label for="lectureLanguage">
+            Language Spoken in Lecture:
+        </label>
+
+        <select id="lectureLanguage">
+
+            <option value="auto">
+                Auto Detect Language
+            </option>
+
+            <option value="English">
+                English
+            </option>
+
+            <option value="Gujarati">
+                ગુજરાતી (Gujarati)
+            </option>
+
+            <option value="Hindi">
+                हिन्दी (Hindi)
+            </option>
+
+        </select>
+
+        <button
+            type="button"
+            id="transcribeLectureButton"
+            class="primary-button">
+
+            Convert Lecture into Text
+
+        </button>
+
+        <div
+    id="lectureTranscriptResult"
+    class="lecture-result"
+    aria-live="polite"
+    aria-atomic="true"
+    role="status">
+</div>
+
+        <div class="lecture-notes-options">
+
+            <h3>Generate Study Notes</h3>
+
+            <label for="lectureNotesLanguage">
+                Choose Notes Language:
+            </label>
+
+            <select id="lectureNotesLanguage">
+
+                <option value="English">English</option>
+
+                <option value="Gujarati">
+                    ગુજરાતી (Gujarati)
+                </option>
+
+                <option value="Hindi">
+                    हिन्दी (Hindi)
+                </option>
+
+            </select>
+
+            <label for="lectureNotesFormat">
+                Choose Notes Format:
+            </label>
+
+            <select id="lectureNotesFormat">
+
+                <option value="short">
+                    Short Notes – Quick Revision
+                </option>
+
+                <option value="detailed">
+                    Detailed Notes – Complete Understanding
+                </option>
+
+            </select>
+
+            <button
+                type="button"
+                id="generateLectureNotesButton"
+                class="primary-button"
+                disabled>
+
+                Generate Lecture Notes
+
+            </button>
+
+        </div>
+
+        <div
+            id="lectureNotesResult"
+            class="lecture-result"
+            aria-live="polite">
+        </div>
+
+    </div>
+
+</section>
+<!-- END LECTURE TO NOTES SECTION -->
+
+<!-- PHOTO TO LEARNING SECTION -->
+<section class="photo-learning-section section" id="photo-learning" aria-labelledby="photoMainHeading">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            AI-POWERED PHOTO LEARNING
+        </span>
+
+        <h2>Turn Your Photos into Learning</h2>
+
+        <p>
+            Upload a photo of your textbook, classroom notes,
+            or study material and extract its text using AI.
+        </p>
+
+    </div>
+
+    <div class="photo-learning-container">
+
+        <div class="upload-icon">📸</div>
+
+        <h3>Upload Your Study Photo</h3>
+
+        <p>
+            Supported formats: JPG, JPEG, PNG and WEBP.
+            Maximum file size: 10 MB.
+        </p>
+
+        <label for="learningImageFile" class="primary-button">
+            Choose Photo
+        </label>
+
+        <input
+            type="file"
+            id="learningImageFile"
+            accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp"
+            hidden
+        >
+
+        <p id="learningImageFileName" class="file-name">
+            No photo selected
+        </p>
+
+        <button
+            type="button"
+            id="extractImageTextButton"
+            class="primary-button">
+
+            Extract Text from Photo
+
+        </button>
+
+        <div
+    id="imageTextResult"
+    class="lecture-result"
+    aria-live="polite"
+    aria-atomic="true"
+    role="status">
+</div>
+
+    </div>
+
+</section>
+<!-- END PHOTO TO LEARNING SECTION -->
+
+        <!-- PDF UPLOAD SECTION -->
+        <section class="pdf-upload-section section" id="pdf-upload" aria-labelledby="pdfMainHeading">
+
+         <div class="section-heading">
+
+            <span class="section-label">
+              SMART PDF LEARNING
+            </span>
+
+            <h2 id="pdfMainHeading">
+    Turn Your PDF into Learning
+            </h2>
+
+            <p>
+              Upload your study material and make learning
+              easier with BhashaBridge.
+            </p>
+
+          </div>
+
+         <div class="pdf-upload-container">
+
+           <div class="upload-icon">
+            📄
+           </div>
+
+           <h3>Upload Your Study PDF</h3>
+
+          <p>
+             Select an educational PDF document
+             to begin your learning journey.
+          </p>
+
+          <label for="pdfFile" class="primary-button">
+              Choose PDF File
+          </label>
+
+          <input
+            type="file"
+            id="pdfFile"
+            accept=".pdf,application/pdf"
+            hidden
+          >
+
+          <p id="fileName" class="file-name">
+             No file selected
+          </p>
+
+         </div>
+        
+<!-- AI NOTES GENERATOR SECTION -->
+
+<div class="notes-generator-container">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            SMART AI NOTES
+        </span>
+
+        <h2>Generate Your Study Notes</h2>
+
+        <p>
+            Turn your uploaded PDF into organized
+            study notes in your preferred language.
+        </p>
+
+    </div>
+
+    <!-- Notes Format Selection -->
+
+    <div class="notes-options">
+
+        <h3>Choose Notes Format</h3>
+
+        <label for="notesFormat">
+            Notes Type:
+        </label>
+
+        <select id="notesFormat">
+            <option value="short">
+                Short Notes – Quick Revision
+            </option>
+
+            <option value="detailed">
+                Detailed Notes – Complete Understanding
+            </option>
+        </select>
+
+        <!-- Language Selection -->
+
+        <label for="notesLanguage">
+            Choose Notes Language:
+        </label>
+
+        <select id="notesLanguage">
+
+            <option value="English">English</option>
+
+            <option value="Gujarati">
+                ગુજરાતી (Gujarati)
+            </option>
+
+            <option value="Hindi">
+                हिन्दी (Hindi)
+            </option>
+
+        </select>
+
+        <!-- Generate Notes Button -->
+
+        <button
+            type="button"
+            id="generateNotesButton"
+            class="primary-button">
+
+            Generate AI Notes
+
+        </button>
+
+    </div>
+
+    <!-- Generated Notes Display -->
+
+    <div
+    id="notesResult"
+    class="notes-result"
+    aria-live="polite"
+    aria-atomic="true"
+    role="status">
+</div>
+</div>
+
+<!-- END AI NOTES GENERATOR SECTION -->
+
+        </section>
+
+        
+        <!-- SMART STUDY PLANNER SECTION -->
+
+        <section class="study-planner-section section" id="study-planner" aria-labelledby="plannerMainHeading">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    SMART STUDY PLANNER
+                </span>
+
+                <h2 id="plannerMainHeading">Plan Your Learning Journey</h2>
+
+                <p>
+                    Organize your study tasks, set daily targets,
+                    and track your learning progress.
+                </p>
+
+            </div>
+
+            <div class="study-planner-container">
+
+                <!-- Daily Study Target -->
+
+                <div class="study-target-card">
+
+                    <h3>🎯 Daily Study Target</h3>
+
+                    <label for="dailyStudyTarget">
+                        Set your daily study target (minutes):
+                    </label>
+
+                    <input
+                        type="number"
+                        id="dailyStudyTarget"
+                        min="1"
+                        max="1440"
+                        value="120"
+                    >
+
+                </div>
+
+                <!-- Add Study Task -->
+
+                <div class="study-task-form">
+
+                    <h3>📚 Add a Study Task</h3>
+
+                    <label for="studySubject">
+                        Subject:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="studySubject"
+                        placeholder="Example: Mathematics"
+                    >
+
+                    <label for="studyTask">
+                        Study Task:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="studyTask"
+                        placeholder="Example: Complete Chapter 2"
+                    >
+
+                    <label for="studyDuration">
+                        Study Duration (minutes):
+                    </label>
+
+                    <input
+                        type="number"
+                        id="studyDuration"
+                        min="1"
+                        max="1440"
+                        placeholder="Example: 45"
+                    >
+
+                    <button
+                        type="button"
+                        id="addStudyTaskButton"
+                        class="primary-button">
+
+                        Add Study Task
+
+                    </button>
+
+                </div>
+
+                <!-- Study Progress -->
+
+                <div class="study-progress-card">
+
+                    <h3>📊 Your Study Progress</h3>
+
+                    <p id="studyProgressText">
+                        0 of 0 tasks completed
+                    </p>
+
+                    <div class="study-progress-bar"
+     role="progressbar"
+     aria-label="Study task completion progress"
+     aria-valuemin="0"
+     aria-valuemax="100"
+     aria-valuenow="0">
+
+    <div id="studyProgressFill" class="study-progress-fill"></div>
+
+</div>
+
+                    <p id="studyTimeText">
+                        Study time: 0 / 120 minutes
+                    </p>
+
+                </div>
+
+                <!-- Study Task List -->
+
+                <div class="study-task-list-container">
+
+                    <h3>📝 Your Study Tasks</h3>
+
+                    <div
+    id="studyTaskList"
+    aria-live="polite"
+    aria-atomic="false"
+    role="region"
+    aria-label="Study tasks">
+
+                        <p>
+                            No study tasks added yet.
+                        </p>
+
+                    </div>
+                  <button
+    type="button"
+    id="clearStudyTasksButton"
+    class="primary-button">
+
+    Clear All Tasks
+
+</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- END SMART STUDY PLANNER SECTION -->
+        
+        <!-- STUDENT PROGRESS TRACKER -->
+
+        <section class="progress-tracker-section section"id="progress-tracker" aria-labelledby="progressMainHeading">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    STUDENT PROGRESS TRACKER
+                </span>
+
+               <h2 id="progressMainHeading">Track Your Learning Progress</h2>
+
+                <p>
+                    Understand your achievements and monitor
+                    your study performance.
+                </p>
+
+            </div>
+
+            <div class="progress-tracker-container">
+
+                <!-- Overall Statistics -->
+
+                <div class="progress-stats-grid">
+
+                    <div class="progress-stat-card">
+                        <span>📝</span>
+                        <h3>Total Quizzes</h3>
+                        <p id="totalQuizzes">0</p>
+                    </div>
+
+                    <div class="progress-stat-card">
+                        <span>🏆</span>
+                        <h3>Average Score</h3>
+                        <p id="averageQuizScore">0%</p>
+                    </div>
+
+                    <div class="progress-stat-card">
+                        <span>📚</span>
+                        <h3>Completed Tasks</h3>
+                        <p id="completedStudyTasks">0</p>
+                    </div>
+
+                    <div class="progress-stat-card">
+                        <span>⏱️</span>
+                        <h3>Study Time</h3>
+                        <p id="totalStudyTime">0 min</p>
+                    </div>
+
+                </div>
+
+                <!-- Overall Learning Progress -->
+
+                <div class="overall-progress-card">
+
+                    <h3>📊 Overall Learning Progress</h3>
+
+                    <p id="overallProgressText">
+                        Start learning to track your progress.
+                    </p>
+
+                    <div class="overall-progress-bar">
+
+                        <div
+    id="overallProgressFill"
+    class="overall-progress-fill"
+    role="progressbar"
+    aria-label="Overall learning progress"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="0">
+</div>
+                    </div>
+
+                </div>
+
+                <!-- Quiz History -->
+
+                <div class="quiz-history-card">
+
+                    <h3>📈 Quiz Performance History</h3>
+
+                    <div
+    id="quizHistoryList"
+    aria-live="polite"
+    aria-atomic="false"
+    role="region"
+    aria-label="Quiz performance history">
+
+                        <p>No quiz history available yet.</p>
+
+                    </div>
+                <!-- Quiz Performance Chart -->
+<div class="quiz-chart-container">
+
+    <h4 id="quizChartHeading">Your Recent Quiz Scores</h4>
+
+    <div
+        id="quizPerformanceChart"
+        class="quiz-performance-chart"
+        role="region"
+        aria-labelledby="quizChartHeading">
+
+        <p>Complete a quiz to see your performance chart.</p>
+
+    </div>
+
+</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- END STUDENT PROGRESS TRACKER -->
+
+        <!-- HOW IT WORKS -->
+        <section class="how-it-works section" id="how-it-works" aria-labelledby="howItWorksMainHeading">
+
+            <div class="section-heading">
+
+               <span class="section-label" data-i18n="howLabel">
+                   SIMPLE LEARNING
+               </span>
+
+                <h2 id="howItWorksMainHeading" data-i18n="howTitle">
+                    How BhashaBridge Works
+                </h2>
+
+                <p data-i18n="howDescription">
+                    A simple journey from learning material
+                    to better understanding.
+                </p>
+
+            </div>
+
+
+            <div class="steps-grid">
+
+              <div class="step-card">
+                <div class="step-icon">📤</div>
+                <h3 data-i18n="step1Title">01. Upload</h3>
+                <p data-i18n="step1Desc">Provide your learning material.</p>
+            </div>
+
+            <div class="step-card">
+               <div class="step-icon">✨</div>
+               <h3 data-i18n="step2Title">02. Understand</h3>
+               <p data-i18n="step2Desc">Understand concepts in your language.</p>
+            </div>
+
+            <div class="step-card">
+               <div class="step-icon">🧠</div>
+               <h3 data-i18n="step3Title">03. Practice</h3>
+               <p data-i18n="step3Desc">Practice and test your knowledge.</p>
+            </div>
+
+            <div class="step-card">
+               <div class="step-icon">📈</div>
+               <h3 data-i18n="step4Title">04. Improve</h3>
+               <p data-i18n="step4Desc">Work towards your learning goals.</p>
+            </div>  
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY BHASHABRIDGE -->
+        <section class="why-section section" aria-labelledby="whyMainHeading">
+
+            <div class="section-heading">
+
+                <span class="section-label" data-i18n="whyLabel">
+                    OUR PURPOSE
+                </span>
+
+                <h2 id="whyMainHeading" data-i18n="whyTitle">
+                    Why Choose BhashaBridge?
+                </h2>
+
+                <p data-i18n="whyDescription">
+                    Education should be accessible to everyone,
+                    regardless of the language they speak.
+                </p>
+
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-card">
+                   <span>🌐</span>
+                   <h3 data-i18n="whyCard1Title">Language Freedom</h3>
+                   <p data-i18n="whyCard1Desc">
+                        Learn in Gujarati, Hindi and English.
+                   </p>
+                </div>
+
+                <div class="why-card">
+                   <span>🎓</span>
+                   <h3 data-i18n="whyCard2Title">Student Focused</h3>
+                   <p data-i18n="whyCard2Desc">
+                        Designed around student learning needs.
+                   </p>
+                </div>
+
+                <div class="why-card">
+                   <span>🤝</span>
+                   <h3 data-i18n="whyCard3Title">Accessible Education</h3>
+                   <p data-i18n="whyCard3Desc">
+                        Making learning easier for everyone.
+                   </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section" aria-labelledby="ctaMainHeading">
+
+            <h2 id="ctaMainHeading" data-i18n="ctaTitle">
+                Your Learning. Your Language. Your Future.
+            </h2>
+
+            <p data-i18n="ctaDescription">
+                Start your journey towards smarter learning.
+            </p>
+
+            <a href="#features"
+                class="primary-button"
+                data-i18n="ctaButton">
+                Explore BhashaBridge
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Website footer">
+
+        <div class="footer-content">
+
+            <a href="#home" class="logo">
+                🌉 BhashaBridge
+            </a>
+
+            <p data-i18n="footerTagline">
+                Learn Without Language Barriers.
+            </p>
+
+            <p class="copyright">
+                © 2026 BhashaBridge.
+                Built for accessible education.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
